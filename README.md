@@ -395,6 +395,10 @@ pytest
 
 ## Citation
 
+If you use this in published research, we are delighted if you could cite the following:
+
 ```
-To add.
+Klapproth, Christopher, "Telomerase RNA gene duplications drive telomeric repeat diversity and evolution in Andrena bees." bioRxiv (2025): 2025-04.
 ```
+
+Doi: https://doi.org/10.64898/2026.12.04.771478
